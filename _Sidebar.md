@@ -1,4 +1,0 @@
-# Home
-# Abstract
-# Introduction
-# Algorithm
