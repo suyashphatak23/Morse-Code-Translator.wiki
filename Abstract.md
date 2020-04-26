@@ -1,3 +1,2 @@
-# Abstract 
 
 We can use python or any other programming language to execute this program. So, we are using python here to convert English into Morse code using concepts of python like dictionaries, for loop, etc. We are asking a user to input a string in English. After that we are storing the string in an empty string container. Then applying a for loop to contain an English letter into Morse code. Then creating dictionary which will hold all the alphabets: Morse letters key: value pairs. As we are creating a function which will return the value of Morse code.
